@@ -1,0 +1,45 @@
+{
+    "name": "Wallball v. 1.3.2 SCORE HOARD",
+    "description": "USE CODE NEWYEARS FOR A SURPRISE!!!!! THIS CODE IS CANCELED TOMORROW IN THE MIDDLE OF THE DAY. \nEvent - SCORE HOARD!!! (work in progress don't use yet)",
+    "dependencies": {
+        "device": "*",
+        "sprite-scaling": "*",
+        "arcade-sprite-util": "github:jwunderl/arcade-sprite-util#v0.5.0",
+        "settings-blocks": "github:microsoft/pxt-settings-blocks#v1.0.0",
+        "Timers": "github:microsoft/arcade-timers#v1.1.0",
+        "arcade-background-scroll": "github:microsoft/arcade-background-scroll#v0.1.2",
+        "pxt-button-combos": "github:jwunderl/pxt-button-combos#v0.0.24",
+        "Notifications": "github:unsignedarduino/notifications#de6517dcc280cafe902ef212f59d4f55a982c7ec",
+        "arcade-text": "github:microsoft/arcade-text#v1.3.0",
+        "browser-events": "*",
+        "Stringify": "github:sargedev/stringify#74e9eee193ec8208a2a12d88e72c218c171a5680",
+        "Makey Makey Keymappings": "github:joylabz/makeymakey-makecode-arcade-extension#1.0.3",
+        "BetterSettings": "github:sargedev/bettersettings#2023.5.1",
+        "Color Fading": "github:jwunderl/pxt-color#v0.2.3",
+        "beta-effects-sav1": "github:kiwiphoenix364/beta-effects-sav1#d9a2eb573a96da9cf86a98aa85d9f2a13d1b0617",
+        "pxt-status-bar": "github:jwunderl/pxt-status-bar#v0.4.2"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "tilemap.g.jres",
+        "tilemap.g.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "branch": "stable4.0",
+        "tag": "v4.0.5",
+        "commits": "https://github.com/microsoft/pxt-arcade/commits/8b2b5c4d581645893dee49bb828fac33726d4556",
+        "target": "4.0.5",
+        "pxt": "12.2.26",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj"
+}
