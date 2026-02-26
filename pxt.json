@@ -17,7 +17,10 @@
         "BetterSettings": "github:sargedev/bettersettings#2023.5.1",
         "Color Fading": "github:jwunderl/pxt-color#v0.2.3",
         "beta-effects-sav1": "github:kiwiphoenix364/beta-effects-sav1#d9a2eb573a96da9cf86a98aa85d9f2a13d1b0617",
-        "pxt-status-bar": "github:jwunderl/pxt-status-bar#v0.4.2"
+        "pxt-status-bar": "github:jwunderl/pxt-status-bar#v0.4.2",
+        "controller": "*",
+        "multiplayer": "*",
+        "animation": "*"
     },
     "files": [
         "main.blocks",
@@ -34,7 +37,7 @@
         "branch": "stable4.0",
         "tag": "v4.0.5",
         "commits": "https://github.com/microsoft/pxt-arcade/commits/8b2b5c4d581645893dee49bb828fac33726d4556",
-        "target": "4.0.5",
+        "target": "4.0.8",
         "pxt": "12.2.26",
         "targetId": "arcade"
     },
